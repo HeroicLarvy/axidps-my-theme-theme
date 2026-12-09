@@ -1,0 +1,12 @@
+{
+  "id": "heroiclarvy.my-theme-theme",
+  "name": "Necro",
+  "version": "1.0.0",
+  "author": "HeroicLarvy",
+  "api": 2,
+  "summary": "A theme from the AxiDPS theme editor",
+  "windows": [],
+  "themes": [
+    "themes/my-theme.json"
+  ]
+}
