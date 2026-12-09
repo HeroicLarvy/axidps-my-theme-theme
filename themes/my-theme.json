@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "id": "my-theme",
+  "label": "Necro",
+  "colours": {
+    "bg": "#000000",
+    "bar": "#12151b",
+    "raise": "#1a1e26",
+    "raise-hi": "#222833",
+    "btn": "#232a35",
+    "btn-hi": "#2e3746",
+    "line": "#242a34",
+    "line-hi": "#343c49",
+    "text": "#00d44a",
+    "title": "#00d44a",
+    "dim": "#9099a7",
+    "faint": "#727c8b",
+    "accent": "#ffdb0f",
+    "accent-hi": "#a9c1ff",
+    "accent-line": "#34456a",
+    "accent-soft": "rgba(122,162,247,.13)",
+    "good": "#00d44a",
+    "bad": "#d60028",
+    "tip": "#0b0d11"
+  },
+  "font": "Lato",
+  "size": 12,
+  "corners": 10,
+  "controlCorners": 6,
+  "border": 1,
+  "rowHeight": 21,
+  "titleHeight": 32,
+  "titleBar": "flat",
+  "rows": "fill",
+  "look": {
+    "opacity": 0.94,
+    "blur": 1
+  },
+  "effects": {
+    "edgeGlow": [
+      "#0c9400"
+    ],
+    "windowLight": "#0c9400"
+  },
+  "titleFont": "Cinzel",
+  "titleSpacing": 0,
+  "barStrength": 0.2,
+  "meBar": "same"
+}
